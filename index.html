@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Urooj Kiyani | Elite Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;500;700&display=swap');
+        
+        body { font-family: 'Space Grotesk', sans-serif; background-color: #020617; color: white; scroll-behavior: smooth; overflow-x: hidden; }
+        .glass { background: rgba(15, 23, 42, 0.8); backdrop-filter: blur(12px); border: 1px solid rgba(255, 255, 255, 0.1); }
+        .gradient-text { background: linear-gradient(90deg, #6366f1, #a855f7, #ec4899); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+
+        /* ULTRA FAST TYPING/MORPHING ANIMATION */
+        .typing::after {
+            content: "Urooj Kiyani";
+            animation: fast-morph 2.5s linear infinite;
+            border-right: 4px solid #a855f7;
+        }
+        @keyframes fast-morph {
+            0%, 5% { content: "U|"; }
+            10% { content: "Uro|"; }
+            15% { content: "Urooj|"; }
+            20% { content: "Urooj K|"; }
+            25%, 45% { content: "Urooj Kiyani|"; }
+            50% { content: "Creat|"; }
+            55% { content: "Creative|"; }
+            60% { content: "Creative Dev|"; }
+            65%, 95% { content: "Creative Developer|"; }
+            100% { content: "U|"; }
+        }
+
+        /* NEON DIVIDER */
+        .divider {
+            height: 2px; width: 100%;
+            background: linear-gradient(90deg, transparent, #6366f1, #ec4899, transparent);
+            position: relative; margin: 60px 0; overflow: hidden;
+            box-shadow: 0 0 15px rgba(99, 102, 241, 0.5);
+        }
+        .divider::after {
+            content: ""; position: absolute; top: 0; left: -100%; width: 30%; height: 100%;
+            background: white; filter: blur(5px);
+            animation: lightning 1.5s infinite linear;
+        }
+        @keyframes lightning { 0% { left: -100%; } 100% { left: 150%; } }
+
+        /* FLOATING SHAPES (Creative Element) */
+        .shape { position: absolute; border-radius: 50%; filter: blur(60px); z-index: -1; opacity: 0.2; animation: float 10s infinite alternate; }
+        @keyframes float { 0% { transform: translate(0, 0); } 100% { transform: translate(100px, 50px); } }
+
+        /* NAV BUTTON GLOW */
+        .nav-link-pro:hover { text-shadow: 0 0 10px #818cf8; transform: scale(1.1); transition: 0.3s; }
+        
+        /* Loading Animation Placeholder */
+        @keyframes placeholder-glow {
+            0% { background-position: -468px 0; }
+            100% { background-position: 468px 0; }
+        }
+        .loading-image {
+            background-color: #0f172a;
+            background-image: linear-gradient(90deg, #0f172a 0%, #1e293b 50%, #0f172a 100%);
+            background-repeat: no-repeat;
+            background-size: 800px 104px;
+            display: inline-block;
+            position: relative;
+            animation-duration: 1.2s;
+            animation-fill-mode: forwards;
+            animation-iteration-count: infinite;
+            animation-name: placeholder-glow;
+            animation-timing-function: linear;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="shape w-96 h-96 bg-indigo-600 top-10 left-10"></div>
+    <div class="shape w-80 h-80 bg-purple-600 bottom-10 right-10"></div>
+
+    <nav class="fixed w-full z-50 glass py-4 px-6 md:px-20 flex justify-between items-center border-b border-white/5">
+        <div class="text-2xl font-black gradient-text tracking-tighter">UK.</div>
+        <div class="hidden lg:flex gap-8 items-center uppercase text-[10px] tracking-widest font-bold">
+            <a href="#about" class="nav-link-pro">About</a>
+            <a href="#skills" class="nav-link-pro">Skills</a>
+            <a href="#certs" class="nav-link-pro">Certificates</a>
+            <a href="#projects" class="nav-link-pro text-indigo-400">Task 02</a>
+            <a href="https://www.linkedin.com/in/urooj-kiyani-7a8756347" target="_blank" class="bg-indigo-600 px-6 py-2 rounded-full hover:bg-white hover:text-indigo-600 transition-all shadow-lg text-xs">LinkedIn</a>
+        </div>
+    </nav>
+
+    <section class="min-h-screen flex flex-col justify-center items-center text-center pt-20 px-4">
+        <h2 class="text-indigo-400 font-medium tracking-[12px] uppercase text-xs mb-6">Innovative Solutions</h2>
+        <h1 class="text-6xl md:text-9xl font-black mb-8 leading-none">
+            I AM <br> <span class="gradient-text typing"></span>
+        </h1>
+        <p class="text-gray-400 max-w-2xl text-lg mb-12 italic">"Coding is not just work, it's an art of solving problems."</p>
+        <div class="flex gap-6">
+            <a href="#projects" class="bg-white text-black px-10 py-4 rounded-full font-bold hover:bg-indigo-500 hover:text-white transition-all shadow-xl">View Task 2</a>
+            <a href="#contact" class="glass px-10 py-4 rounded-full border border-white/20 hover:border-indigo-500 transition-all font-bold">Contact</a>
+        </div>
+    </section>
+
+    <div class="divider"></div>
+
+    <section id="about" class="py-20 px-6 md:px-20">
+        <div class="max-w-6xl mx-auto glass p-10 rounded-[50px] grid md:grid-cols-2 gap-16 items-center shadow-2xl">
+            
+            <div id="image-container" class="relative group h-[450px] rounded-3xl overflow-hidden border border-white/10 loading-image shadow-indigo-500/20 shadow-xl">
+                
+                <img id="profile-pic" src="c:\Users\urooj\OneDrive\Desktop\Ruhii_khan\IMG-20251202-WA0002.jpg" class="w-full h-full object-cover grayscale transition duration-500 group-hover:scale-110 group-hover:grayscale-0" alt="Urooj">
+                
+                <div class="absolute inset-0 bg-gradient-to-t from-indigo-900/90 to-transparent flex items-end p-8">
+                    <p class="text-white font-black tracking-widest text-2xl">UROOJ KIYANI</p>
+                </div>
+            </div>
+
+            <div>
+                <h3 class="text-5xl font-black mb-6 gradient-text">Vision.</h3>
+                <p class="text-gray-300 text-xl leading-relaxed mb-8">Main ek enthusiast developer hoon jo modern web technologies ka use karke aise solutions banati hoon jo user-friendly aur fast hon. Yeh portfolio mere internship safar ka ek saboot hai.</p>
+                <a href="https://www.linkedin.com/in/urooj-kiyani-7a8756347" target="_blank" class="inline-flex items-center gap-3 text-indigo-400 font-bold hover:gap-5 transition-all text-lg">
+                    Check my professional profile <i class="fas fa-arrow-right"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <div class="divider"></div>
+
+    <section id="skills" class="py-20 px-6 md:px-20">
+        <h3 class="text-center text-4xl font-black mb-20 uppercase tracking-widest">Skill <span class="text-indigo-500">Forge</span></h3>
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-4 max-w-5xl mx-auto">
+            <div class="glass p-12 rounded-full aspect-square flex flex-col items-center justify-center hover:bg-indigo-600/20 transition cursor-help border-2 border-indigo-500/20">
+                <i class="fab fa-html5 text-4xl mb-2 text-orange-500"></i>
+                <span class="text-[10px] font-bold">HTML5</span>
+            </div>
+            <div class="glass p-12 rounded-full aspect-square flex flex-col items-center justify-center hover:bg-blue-600/20 transition cursor-help border-2 border-blue-500/20">
+                <i class="fab fa-css3-alt text-4xl mb-2 text-blue-400"></i>
+                <span class="text-[10px] font-bold">CSS3</span>
+            </div>
+            <div class="glass p-12 rounded-full aspect-square flex flex-col items-center justify-center hover:bg-yellow-600/20 transition cursor-help border-2 border-yellow-500/20">
+                <i class="fab fa-js text-4xl mb-2 text-yellow-400"></i>
+                <span class="text-[10px] font-bold">JS ES6</span>
+            </div>
+            <div class="glass p-12 rounded-full aspect-square flex flex-col items-center justify-center hover:bg-purple-600/20 transition cursor-help border-2 border-purple-500/20">
+                <i class="fab fa-react text-4xl mb-2 text-purple-400"></i>
+                <span class="text-[10px] font-bold">React</span>
+            </div>
+        </div>
+    </section>
+
+    <div class="divider"></div>
+
+    <section id="projects" class="py-20 px-6 md:px-20">
+        <div class="max-w-4xl mx-auto">
+            <div class="text-center mb-12">
+                <h3 class="text-5xl font-black italic text-indigo-400 mb-4">TASK 02</h3>
+                <p class="text-gray-500">Persistent Productivity Tool using LocalStorage</p>
+            </div>
+            <div class="glass p-10 rounded-[40px] border-t-4 border-indigo-500 shadow-indigo-500/10 shadow-2xl">
+                <div class="flex flex-col md:flex-row gap-4 mb-10">
+                    <input type="text" id="taskInput" placeholder="Add a new challenge..." class="flex-1 bg-white/5 border border-white/10 px-8 py-5 rounded-2xl outline-none focus:border-indigo-500 transition text-lg">
+                    <button onclick="addTask()" class="bg-indigo-600 px-10 py-5 rounded-2xl font-black hover:scale-105 transition-all shadow-xl shadow-indigo-600/40">ADD</button>
+                </div>
+                <ul id="taskList" class="space-y-4"></ul>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contact" class="py-32 text-center relative overflow-hidden">
+        <div class="relative z-10">
+            <h3 class="text-5xl font-black mb-12">Ready for <span class="gradient-text">Impact?</span></h3>
+            
+            <div class="flex flex-wrap justify-center gap-6 mb-16">
+                <a href="https://www.linkedin.com/in/urooj-kiyani-7a8756347" target="_blank" class="bg-[#0077b5] px-10 py-5 rounded-full font-bold flex items-center gap-3 hover:scale-110 transition shadow-2xl">
+                    <i class="fab fa-linkedin text-2xl"></i> LINKEDIN PROFILE
+                </a>
+                <a href="https://github.com/uroojkiyani" target="_blank" class="bg-white text-black px-10 py-5 rounded-full font-bold flex items-center gap-3 hover:scale-110 transition shadow-2xl">
+                    <i class="fab fa-github text-2xl"></i> GITHUB REPO
+                </a>
+            </div>
+
+            <div class="flex justify-center gap-12 text-3xl text-gray-600">
+                <a href="mailto:submissions.archtech@gmail.com" class="hover:text-red-500 transition"><i class="fas fa-envelope"></i></a>
+            </div>
+            <p class="mt-20 text-gray-800 font-bold tracking-[5px]">UROOJ KIYANI © 2026 ARCHTECH INTERN</p>
+        </div>
+    </footer>
+
+    <script>
+        // Placeholder loading logic
+        window.addEventListener('load', function() {
+            document.getElementById('image-container').classList.remove('loading-image');
+        });
+
+        // Task 2 Persistence Logic
+        const taskInput = document.getElementById('taskInput');
+        const taskList = document.getElementById('taskList');
+        let tasks = JSON.parse(localStorage.getItem('uroojTasks')) || [];
+
+        function render() {
+            taskList.innerHTML = "";
+            tasks.forEach((t, i) => {
+                const li = document.createElement('li');
+                li.className = "flex justify-between items-center glass p-6 rounded-3xl border border-white/5 hover:border-indigo-500/40 transition-all";
+                li.innerHTML = `
+                    <div class="flex items-center gap-5">
+                        <input type="checkbox" ${t.done ? 'checked' : ''} onchange="toggle(${i})" class="w-6 h-6 accent-indigo-500 cursor-pointer">
+                        <span class="${t.done ? 'line-through text-gray-600' : 'text-gray-100'} font-bold text-lg">${t.text}</span>
+                    </div>
+                    <button onclick="del(${i})" class="text-gray-500 hover:text-red-500 text-xl transition"><i class="fas fa-trash-alt"></i></button>
+                `;
+                taskList.appendChild(li);
+            });
+            localStorage.setItem('uroojTasks', JSON.stringify(tasks));
+        }
+
+        function addTask() {
+            if (taskInput.value.trim()) {
+                tasks.push({ text: taskInput.value, done: false });
+                taskInput.value = "";
+                render();
+            }
+        }
+        function toggle(i) { tasks[i].done = !tasks[i].done; render(); }
+        function del(i) { tasks.splice(i, 1); render(); }
+        render();
+        taskInput.addEventListener("keypress", (e) => { if(e.key === "Enter") addTask(); });
+    </script>
+</body>
+</html>
